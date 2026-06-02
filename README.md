@@ -1,2 +1,2 @@
-# trabalho-agrinho
-Samyra gabriela 2C 
+# agrinho-site
+sem o uso do java script
